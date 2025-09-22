@@ -1,0 +1,5 @@
+set proxy_http=10.0.0.2:3128
+
+set proxy_https=10.0.0.2:3128
+
+composer global require laravel/installer
